@@ -1,6 +1,6 @@
-# GhostNet
+# ghostnet
 
-GhostNet is a Layer 2 overlay network built from scratch in Python. It uses Linux TAP interfaces and UDP tunneling so machines on separate hosts can exchange Ethernet frames as if they were on the same local network.
+ghostnet is a Layer 2 overlay network built from scratch in Python. It uses Linux TAP interfaces and UDP tunneling so machines on separate hosts can exchange Ethernet frames as if they were on the same local network.
 
 ## Current architecture
 
